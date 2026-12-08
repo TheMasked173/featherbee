@@ -58,6 +58,29 @@ body {
   text-align: left;
 }
 
+/* ===== ADVERTISEMENT SECTION ===== */
+.advertisement {
+  margin: 0 auto 1.5rem;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.advertisement h2 {
+  margin: 0 0 0.5rem;
+  color: #555;
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.advertisement img {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
 /* ===== EVENTS SECTION ===== */
 .events {
   max-width: 1000px;
@@ -183,6 +206,10 @@ footer {
   .about-box {
     padding: 1.2rem;
     margin: 0 1rem 1.5rem;
+  }
+
+  .advertisement {
+    margin-bottom: 1.25rem;
   }
 
   .logo-circle {
